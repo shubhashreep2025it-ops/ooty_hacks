@@ -1,0 +1,12 @@
+worldcover_class,class_name,fuel_model,load_1h_tpa,load_10h_tpa,load_100h_tpa,bed_depth_ft,parameter_status
+10,Tree cover,TL6,2.4,1.2,1.2,0.3,estimated_from_us_model
+20,Shrubland,SH2,1.35,2.4,0.75,1.0,estimated_from_us_model
+30,Grassland,GR4,0.25,0,0,2.0,estimated_from_us_model
+40,Cropland,NB3,0,0,0,0,assumed_nonburnable
+50,Built-up,NB1,0,0,0,0,assumed_nonburnable
+60,Bare / sparse vegetation,NB9,0,0,0,0,assumed_nonburnable
+70,Snow and ice,NB2,0,0,0,0,assumed_nonburnable
+80,Permanent water bodies,NB8,0,0,0,0,assumed_nonburnable
+90,Herbaceous wetland,GR3,0.1,0.4,0,2.0,estimated_from_us_model
+95,Mangroves,,,,,,unassigned
+100,Moss and lichen,,,,,,unassigned

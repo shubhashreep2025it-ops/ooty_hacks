@@ -1,0 +1,11 @@
+numpy
+pandas
+pyarrow
+rasterio
+shapely>=2
+pyproj
+requests
+pyyaml
+pystac-client
+planetary-computer
+pytest

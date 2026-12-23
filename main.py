@@ -11,10 +11,15 @@ app = FastAPI(
     version="1.0.0"
 )
 
+# Simulation configuration
+GRID_ROWS = 64
+GRID_COLS = 64
+TIME_STEP_MINUTES = 10
+
 simulation = FireSimulation(
-    rows=64,
-    cols=64,
-    time_step_minutes=10
+    rows=GRID_ROWS,
+    cols=GRID_COLS,
+    time_step_minutes=TIME_STEP_MINUTES
 )
 
 
@@ -58,12 +63,27 @@ def ignite_fire(request: IgnitionRequest):
 @app.post("/simulation/step")
 def advance_simulation():
 
-    simulation.advance_step()
-
-    return simulation.get_fire_summary()
+    return simulation.advance_step()
 
 
 @app.get("/simulation/summary")
 def simulation_summary():
 
     return simulation.get_fire_summary()
+
+
+@app.post("/simulation/reset")
+def reset_simulation():
+
+    global simulation
+
+    simulation = FireSimulation(
+        rows=GRID_ROWS,
+        cols=GRID_COLS,
+        time_step_minutes=TIME_STEP_MINUTES
+    )
+
+    return {
+        "message": "Simulation reset successfully",
+        "simulation": simulation.get_fire_summary()
+    }
