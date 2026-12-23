@@ -1,0 +1,66 @@
+# ==============================
+# Environment and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python cache and generated files
+# ==============================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+
+# ==============================
+# Node dependencies
+# ==============================
+v9/frontend/node_modules/
+
+# Frontend build output
+v9/frontend/dist/
+
+# ==============================
+# V5 large caches
+# ==============================
+v5/cache_power.pkl
+v5/cache_dem.pkl
+v5/*.pkl
+
+# ==============================
+# V7 raw satellite downloads
+# ==============================
+v7/raw_downloads/
+
+# V7 large generated datasets
+v7/fire_observations_raw.csv
+v7/fire_observations_clean.csv
+v7/environmental_features_v7.csv
+v7/fire_location_day.csv
+
+# ==============================
+# V9 generated Python cache
+# ==============================
+v9/**/__pycache__/
+
+# ==============================
+# V10 generated Python cache
+# ==============================
+v10/**/__pycache__/
+
+# ==============================
+# CatBoost generated logs
+# ==============================
+catboost_info/
+
+# ==============================
+# Reports
+# ==============================
+reports/
+# Generated V5 dataset files
+dataset/india_wildfire_enriched_v5.csv
+dataset/india_wildfire_enriched_v5.pkl

@@ -1,0 +1,458 @@
+{
+  "dataset_version": "V8_DRYSEASON_2019_2024_32FEATS",
+  "feature_count": 32,
+  "splits": {
+    "train": "2019-01-01 to 2022-12-30",
+    "val": "2023-01-01 to 2023-12-30",
+    "test": "2024-01-01 to 2024-12-30",
+    "n_train": 719704,
+    "n_val": 179162,
+    "n_test": 179894
+  },
+  "random_seed": 42,
+  "candidates": {
+    "V9_XGBoost_d6": {
+      "hyperparameters": {
+        "max_depth": 6,
+        "n_estimators": 400,
+        "learning_rate": 0.05
+      },
+      "val_2023": {
+        "n": 179162,
+        "positives": 37264,
+        "pos_rate": 0.208,
+        "pr_auc": 0.7773,
+        "roc_auc": 0.9174,
+        "brier": 0.0864,
+        "log_loss": 0.2809,
+        "ece": 0.0043,
+        "threshold": 0.37,
+        "precision": 0.6785,
+        "recall": 0.7299,
+        "f1": 0.7033,
+        "specificity": 0.9092,
+        "balanced_accuracy": 0.8195
+      },
+      "test_2024": {
+        "n": 179894,
+        "positives": 34482,
+        "pos_rate": 0.1917,
+        "pr_auc": 0.7592,
+        "roc_auc": 0.918,
+        "brier": 0.0831,
+        "log_loss": 0.2704,
+        "ece": 0.0038,
+        "threshold": 0.37,
+        "precision": 0.6766,
+        "recall": 0.7018,
+        "f1": 0.689,
+        "specificity": 0.9205,
+        "balanced_accuracy": 0.8111
+      },
+      "inference_ms_179k": 222.56,
+      "model_size_mb": 1.99,
+      "model_sha256": "55186d566944f665e6c8c070b41cbf2f15460621a575626e6c97fbf923956f24",
+      "train_time_sec": 0.0
+    },
+    "V10_LightGBM": {
+      "hyperparameters": {
+        "n_estimators": 800,
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "min_child_samples": 50,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.7,
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbose": -1,
+        "best_iteration": 367
+      },
+      "val_2023": {
+        "n": 179162,
+        "positives": 37264,
+        "pos_rate": 0.208,
+        "pr_auc": 0.7784,
+        "roc_auc": 0.9179,
+        "brier": 0.0861,
+        "log_loss": 0.2802,
+        "ece": 0.0046,
+        "threshold": 0.38,
+        "precision": 0.6868,
+        "recall": 0.7218,
+        "f1": 0.7039,
+        "specificity": 0.9135,
+        "balanced_accuracy": 0.8177
+      },
+      "test_2024": {
+        "n": 179894,
+        "positives": 34482,
+        "pos_rate": 0.1917,
+        "pr_auc": 0.7589,
+        "roc_auc": 0.9183,
+        "brier": 0.0831,
+        "log_loss": 0.2701,
+        "ece": 0.0046,
+        "threshold": 0.38,
+        "precision": 0.6842,
+        "recall": 0.6935,
+        "f1": 0.6888,
+        "specificity": 0.9241,
+        "balanced_accuracy": 0.8088
+      },
+      "inference_ms_179k": 1203.99,
+      "model_size_mb": 2.438,
+      "model_sha256": "6825d8c257d5859a9bedea412caac940d8ba4958b91185a4866c3386693f1140",
+      "train_time_sec": 18.36
+    },
+    "V10_CatBoost": {
+      "hyperparameters": {
+        "iterations": 800,
+        "learning_rate": 0.05,
+        "depth": 6,
+        "l2_leaf_reg": 5.0,
+        "random_seed": 42,
+        "verbose": 0,
+        "thread_count": -1,
+        "best_iteration": 796
+      },
+      "val_2023": {
+        "n": 179162,
+        "positives": 37264,
+        "pos_rate": 0.208,
+        "pr_auc": 0.7775,
+        "roc_auc": 0.9167,
+        "brier": 0.0864,
+        "log_loss": 0.2816,
+        "ece": 0.0053,
+        "threshold": 0.39,
+        "precision": 0.6872,
+        "recall": 0.7178,
+        "f1": 0.7022,
+        "specificity": 0.9142,
+        "balanced_accuracy": 0.816
+      },
+      "test_2024": {
+        "n": 179894,
+        "positives": 34482,
+        "pos_rate": 0.1917,
+        "pr_auc": 0.7586,
+        "roc_auc": 0.9173,
+        "brier": 0.0833,
+        "log_loss": 0.2713,
+        "ece": 0.0031,
+        "threshold": 0.39,
+        "precision": 0.6894,
+        "recall": 0.6866,
+        "f1": 0.688,
+        "specificity": 0.9266,
+        "balanced_accuracy": 0.8066
+      },
+      "inference_ms_179k": 41.53,
+      "model_size_mb": 0.885,
+      "model_sha256": "85894096eb877dfa5829e20aea30b900060ed692fd02711c10193c847786afc3",
+      "train_time_sec": 78.47
+    },
+    "V10_XGBoost_Tuned": {
+      "hyperparameters": {
+        "n_estimators": 800,
+        "learning_rate": 0.03,
+        "max_depth": 6,
+        "min_child_weight": 50,
+        "reg_lambda": 2.0,
+        "subsample": 0.8,
+        "colsample_bytree": 0.7,
+        "tree_method": "hist",
+        "early_stopping_rounds": 50,
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "verbosity": 0,
+        "n_jobs": -1,
+        "best_iteration": 796
+      },
+      "val_2023": {
+        "n": 179162,
+        "positives": 37264,
+        "pos_rate": 0.208,
+        "pr_auc": 0.7779,
+        "roc_auc": 0.9179,
+        "brier": 0.0861,
+        "log_loss": 0.2803,
+        "ece": 0.0043,
+        "threshold": 0.37,
+        "precision": 0.6799,
+        "recall": 0.7306,
+        "f1": 0.7043,
+        "specificity": 0.9097,
+        "balanced_accuracy": 0.8201
+      },
+      "test_2024": {
+        "n": 179894,
+        "positives": 34482,
+        "pos_rate": 0.1917,
+        "pr_auc": 0.7597,
+        "roc_auc": 0.9184,
+        "brier": 0.083,
+        "log_loss": 0.2699,
+        "ece": 0.0044,
+        "threshold": 0.37,
+        "precision": 0.6776,
+        "recall": 0.702,
+        "f1": 0.6896,
+        "specificity": 0.9208,
+        "balanced_accuracy": 0.8114
+      },
+      "inference_ms_179k": 576.32,
+      "model_size_mb": 3.873,
+      "model_sha256": "183d5fdc77718ab5020e9177d337e846b029603faf4b3f9f7ebb2d2bf1a3d12b",
+      "train_time_sec": 70.29
+    }
+  },
+  "shap_top10_global": [
+    {
+      "feature": "hist_forest_det_30d",
+      "mean_abs_shap": 0.96026
+    },
+    {
+      "feature": "hist_forest_det_7d",
+      "mean_abs_shap": 0.81032
+    },
+    {
+      "feature": "ALLSKY_SFC_SW_DWN",
+      "mean_abs_shap": 0.33517
+    },
+    {
+      "feature": "PRECTOTCORR",
+      "mean_abs_shap": 0.28629
+    },
+    {
+      "feature": "forest_area_km2",
+      "mean_abs_shap": 0.21617
+    },
+    {
+      "feature": "RH2M",
+      "mean_abs_shap": 0.20468
+    },
+    {
+      "feature": "season_cos",
+      "mean_abs_shap": 0.17468
+    },
+    {
+      "feature": "latitude",
+      "mean_abs_shap": 0.13924
+    },
+    {
+      "feature": "season_sin",
+      "mean_abs_shap": 0.11918
+    },
+    {
+      "feature": "vpd_kpa",
+      "mean_abs_shap": 0.11347
+    }
+  ],
+  "shap_sample_explanation": {
+    "probability": 0.1397,
+    "top_contributors": [
+      {
+        "feature": "hist_forest_det_30d",
+        "value": 58.0,
+        "shap_contribution": 0.81668,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "season_cos",
+        "value": -0.7075,
+        "shap_contribution": -0.5268,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "hist_forest_det_7d",
+        "value": 1.0,
+        "shap_contribution": -0.42732,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "vpd_kpa",
+        "value": 3.4229,
+        "shap_contribution": 0.22632,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "RH2M",
+        "value": 34.42,
+        "shap_contribution": 0.15979,
+        "direction": "increases_risk"
+      }
+    ],
+    "summary": "Predicted probability 0.140; top associated features: hist_forest_det_30d (+0.817), season_cos (-0.527), hist_forest_det_7d (-0.427).",
+    "disclaimer": "SHAP contributions reflect model feature associations, not proof of fire causation."
+  },
+  "regional_2024_v9": {
+    "Central India": {
+      "n": 41353,
+      "positives": 9214,
+      "pos_rate": 0.2228,
+      "pr_auc": 0.7793,
+      "roc_auc": 0.9118,
+      "f1": 0.7049,
+      "precision": 0.6702,
+      "recall": 0.7435,
+      "brier": 0.0925,
+      "insufficient_sample": false
+    },
+    "Eastern India": {
+      "n": 28287,
+      "positives": 4493,
+      "pos_rate": 0.1588,
+      "pr_auc": 0.78,
+      "roc_auc": 0.934,
+      "f1": 0.7057,
+      "precision": 0.6862,
+      "recall": 0.7262,
+      "brier": 0.0661,
+      "insufficient_sample": false
+    },
+    "North Plains": {
+      "n": 9665,
+      "positives": 1545,
+      "pos_rate": 0.1599,
+      "pr_auc": 0.717,
+      "roc_auc": 0.9161,
+      "f1": 0.6673,
+      "precision": 0.6591,
+      "recall": 0.6757,
+      "brier": 0.0751,
+      "insufficient_sample": false
+    },
+    "Northeast": {
+      "n": 30683,
+      "positives": 5609,
+      "pos_rate": 0.1828,
+      "pr_auc": 0.6941,
+      "roc_auc": 0.9006,
+      "f1": 0.6401,
+      "precision": 0.6439,
+      "recall": 0.6363,
+      "brier": 0.09,
+      "insufficient_sample": false
+    },
+    "Other": {
+      "n": 8949,
+      "positives": 782,
+      "pos_rate": 0.0874,
+      "pr_auc": 0.5588,
+      "roc_auc": 0.9138,
+      "f1": 0.534,
+      "precision": 0.5833,
+      "recall": 0.4923,
+      "brier": 0.0539,
+      "insufficient_sample": false
+    },
+    "West & Arid": {
+      "n": 10646,
+      "positives": 1587,
+      "pos_rate": 0.1491,
+      "pr_auc": 0.7359,
+      "roc_auc": 0.9391,
+      "f1": 0.6897,
+      "precision": 0.6743,
+      "recall": 0.7057,
+      "brier": 0.0655,
+      "insufficient_sample": false
+    },
+    "Western Ghats & South": {
+      "n": 40390,
+      "positives": 8617,
+      "pos_rate": 0.2133,
+      "pr_auc": 0.7825,
+      "roc_auc": 0.9175,
+      "f1": 0.7033,
+      "precision": 0.7071,
+      "recall": 0.6994,
+      "brier": 0.0876,
+      "insufficient_sample": false
+    },
+    "Western Himalayas": {
+      "n": 9921,
+      "positives": 2635,
+      "pos_rate": 0.2656,
+      "pr_auc": 0.7921,
+      "roc_auc": 0.9056,
+      "f1": 0.7117,
+      "precision": 0.6887,
+      "recall": 0.7362,
+      "brier": 0.1063,
+      "insufficient_sample": false
+    }
+  },
+  "uncertainty_2024_counts": {
+    "HIGH_RISK": 29482,
+    "LOW_RISK": 135777,
+    "HIGH_UNCERTAINTY": 14635,
+    "INSUFFICIENT_DATA": 0
+  },
+  "drift_2023_vs_2024": {
+    "overall_status": "WARNING",
+    "auto_retrain_triggered": false,
+    "probability_psi": 0.0066,
+    "probability_mean_delta": -0.0173,
+    "drifted_features_alert": [],
+    "drifted_features_warning": [
+      "nasa_precip_90d_mm PSI=0.162"
+    ],
+    "top_feature_psi": {
+      "nasa_precip_90d_mm": 0.1622,
+      "nasa_cdd_days": 0.0928,
+      "nasa_tmax_7d_mean": 0.0671,
+      "T2M_MAX": 0.0543,
+      "nasa_rh_30d_mean": 0.0527,
+      "GWETTOP": 0.049,
+      "vpd_kpa": 0.0487,
+      "nasa_precip_30d_mm": 0.0486,
+      "nasa_rh_7d_mean": 0.0421,
+      "T2M": 0.0388
+    },
+    "missing_pct": {
+      "T2M_MAX": 0.0,
+      "T2M_MIN": 0.0,
+      "T2M": 0.0,
+      "RH2M": 0.0,
+      "PRECTOTCORR": 0.0,
+      "ALLSKY_SFC_SW_DWN": 0.0,
+      "WS10M": 0.0,
+      "wind_sin": 0.0,
+      "wind_cos": 0.0,
+      "GWETTOP": 0.0,
+      "GWETROOT": 0.133,
+      "nasa_cdd_days": 0.0,
+      "nasa_precip_7d_mm": 0.0,
+      "nasa_precip_14d_mm": 0.0,
+      "nasa_precip_30d_mm": 0.0,
+      "nasa_precip_90d_mm": 0.0,
+      "nasa_solar_rad_7d_mean": 0.0,
+      "nasa_tmax_7d_mean": 0.0,
+      "nasa_rh_7d_mean": 0.0,
+      "nasa_rh_30d_mean": 0.0,
+      "nasa_gwet_top_7d_delta": 0.0,
+      "vpd_kpa": 0.0,
+      "temp_range_c": 0.0,
+      "precip_ratio_7_30": 0.0,
+      "hist_forest_det_7d": 0.0,
+      "hist_forest_det_30d": 0.0,
+      "forest_coverage_pct": 0.0,
+      "forest_area_km2": 0.0,
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "season_sin": 0.0,
+      "season_cos": 0.0
+    }
+  },
+  "selection_decision": {
+    "best_v10_candidate": "V10_XGBoost_Tuned",
+    "v9_test_pr_auc": 0.7592,
+    "best_v10_test_pr_auc": 0.7597,
+    "pr_auc_delta": 0.0005,
+    "recommendation": "RETAIN_V9_BASELINE"
+  },
+  "elapsed_sec": 294.05
+}
