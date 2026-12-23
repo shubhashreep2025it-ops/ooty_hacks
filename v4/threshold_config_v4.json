@@ -1,0 +1,34 @@
+{
+  "global": {
+    "balanced": 0.22499999999999992,
+    "balanced_unconstrained": 0.22499999999999992,
+    "high_recall": 0.12999999999999995,
+    "high_precision": 0.3549999999999998
+  },
+  "seasonal": {
+    "balanced": {
+      "Monsoon (JJAS)": 0.11999999999999997,
+      "Post-Monsoon (ON)": 0.22999999999999993,
+      "Pre-Monsoon/Summer (MAM)": 0.4549999999999998,
+      "Winter (DJF)": 0.17499999999999993
+    },
+    "balanced_unconstrained": {
+      "Monsoon (JJAS)": 0.11999999999999997,
+      "Post-Monsoon (ON)": 0.22999999999999993,
+      "Pre-Monsoon/Summer (MAM)": 0.23999999999999988,
+      "Winter (DJF)": 0.17499999999999993
+    },
+    "high_recall": {
+      "Monsoon (JJAS)": 0.07999999999999999,
+      "Post-Monsoon (ON)": 0.10999999999999997,
+      "Pre-Monsoon/Summer (MAM)": 0.15999999999999995,
+      "Winter (DJF)": 0.14999999999999997
+    },
+    "high_precision": {
+      "Monsoon (JJAS)": 0.16999999999999993,
+      "Post-Monsoon (ON)": 0.2499999999999999,
+      "Pre-Monsoon/Summer (MAM)": 0.4499999999999998,
+      "Winter (DJF)": 0.22499999999999992
+    }
+  }
+}
