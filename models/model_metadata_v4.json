@@ -1,0 +1,118 @@
+{
+  "version": "FIRELINE_v4",
+  "model_type": "CatBoostClassifier",
+  "model_file": "catboost_wildfire_v4.cbm",
+  "features": [
+    "tmax_c",
+    "tmin_c",
+    "tavg_c",
+    "relative_humidity_pct",
+    "dew_point_c",
+    "wind_speed_m_s",
+    "wind_max_m_s",
+    "wind_gust_m_s",
+    "wind_direction_deg",
+    "rainfall_daily_mm",
+    "rainfall_prev_7d_mm",
+    "rainfall_prev_30d_mm",
+    "temperature_anomaly_c",
+    "rainfall_anomaly_z",
+    "drought_index",
+    "spi",
+    "ndvi",
+    "evi",
+    "fuel_moisture_live_pct",
+    "fuel_moisture_dead_pct",
+    "soil_moisture_pct",
+    "vegetation_dryness_index",
+    "elevation_m",
+    "slope_deg",
+    "population_density_per_km2",
+    "distance_to_road_km",
+    "distance_to_village_km",
+    "distance_to_settlement_km",
+    "distance_to_farmland_km",
+    "tourism_activity",
+    "lightning_count_prev_24h",
+    "thunderstorm",
+    "fire_count_prev_5yr",
+    "drought_count_prev_5yr",
+    "season_sin",
+    "season_cos",
+    "vpd_kpa",
+    "dew_depression",
+    "hot_dry",
+    "wind_dry",
+    "fuel_dryness",
+    "dead_fuel_dry_wind",
+    "rain_recent_share",
+    "dry_spell",
+    "drought_vpd",
+    "lightning_dry",
+    "temp_range",
+    "ndvi_evi_gap",
+    "vegetation_type_Mixed Forest",
+    "vegetation_type_Montane Forest",
+    "vegetation_type_Thorn Forest",
+    "vegetation_type_Tropical Dry Deciduous",
+    "vegetation_type_Tropical Evergreen",
+    "vegetation_type_Tropical Moist Deciduous",
+    "terrain_type_Hilly",
+    "terrain_type_Mountain",
+    "terrain_type_Plain",
+    "soil_type_Alluvial",
+    "soil_type_Black",
+    "soil_type_Forest loam",
+    "soil_type_Laterite",
+    "soil_type_Mountain",
+    "soil_type_Red",
+    "soil_type_Sandy"
+  ],
+  "thresholds": {
+    "global": {
+      "balanced": 0.22499999999999992,
+      "balanced_unconstrained": 0.22499999999999992,
+      "high_recall": 0.12999999999999995,
+      "high_precision": 0.3549999999999998
+    },
+    "seasonal": {
+      "balanced": {
+        "Monsoon (JJAS)": 0.11999999999999997,
+        "Post-Monsoon (ON)": 0.22999999999999993,
+        "Pre-Monsoon/Summer (MAM)": 0.4549999999999998,
+        "Winter (DJF)": 0.17499999999999993
+      },
+      "balanced_unconstrained": {
+        "Monsoon (JJAS)": 0.11999999999999997,
+        "Post-Monsoon (ON)": 0.22999999999999993,
+        "Pre-Monsoon/Summer (MAM)": 0.23999999999999988,
+        "Winter (DJF)": 0.17499999999999993
+      },
+      "high_recall": {
+        "Monsoon (JJAS)": 0.07999999999999999,
+        "Post-Monsoon (ON)": 0.10999999999999997,
+        "Pre-Monsoon/Summer (MAM)": 0.15999999999999995,
+        "Winter (DJF)": 0.14999999999999997
+      },
+      "high_precision": {
+        "Monsoon (JJAS)": 0.16999999999999993,
+        "Post-Monsoon (ON)": 0.2499999999999999,
+        "Pre-Monsoon/Summer (MAM)": 0.4499999999999998,
+        "Winter (DJF)": 0.22499999999999992
+      }
+    }
+  },
+  "platt": {
+    "a": 0.9897440558785198,
+    "b": 0.027792126566524106
+  },
+  "params": {
+    "iterations": 450,
+    "learning_rate": 0.017664394760743156,
+    "depth": 4,
+    "l2_leaf_reg": 6.587027797781973,
+    "random_seed": 42,
+    "verbose": 0
+  },
+  "trained_on": "original rows 2019-2023 (n=9980, strict no-2024 leakage)"
+}
