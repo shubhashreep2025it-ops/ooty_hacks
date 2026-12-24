@@ -6,4 +6,5 @@ matplotlib
 seaborn
 joblib
 fastapi
+uvicorn[standard]
 uvicorn

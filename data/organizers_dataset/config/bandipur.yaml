@@ -1,0 +1,24 @@
+# Add another forest by copying this file. No coordinates are typed in by hand:
+# the boundary is downloaded (or read from your file) and everything derives from it.
+site:
+  id: bandipur
+  osm_name_regex: "Bandipur"
+  expected_area_km2: [872.24, 912.04]   # published figures, used only to check the boundary
+  boundary_path: null                   # set to an official GeoJSON (WGS84) to override OSM
+  buffer_km: 5
+grid:
+  resolution_m: 100
+  crs: auto                             # UTM zone of the boundary centroid (Bandipur: EPSG:32643)
+fires:
+  start: "2012-01-20"
+  end: "2025-12-31"
+  day_range: 5
+weather:                                # free Open-Meteo quota: widen the range over several days
+  start: "2019-01-01"
+  end: "2025-12-31"
+vegetation:
+  ndvi_start: "2019-01-01"
+  ndvi_end: "2025-12-31"
+  ndmi_start: "2025-01-01"              # pre-monsoon fire-season composite
+  ndmi_end: "2025-04-30"
+  max_cloud_pct: 40
